@@ -1,0 +1,25 @@
+# Data
+data/raw/housing.tgz
+data/raw/housing/
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

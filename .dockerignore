@@ -1,0 +1,10 @@
+.git
+.gitignore
+*.md
+data/
+notebooks/
+reports/
+src/
+__pycache__/
+*.pyc
+.DS_Store
